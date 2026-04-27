@@ -1,5 +1,6 @@
 *This project has been created as part of the 42 curriculum by bdebbagh, molahrech.*
 
+
 ## Description
 A-Maze-ing is a Python maze generator that reads a config file, generates a random maze,
 adds a visible "42" pattern when size allows, and writes the maze to a hexadecimal wall
